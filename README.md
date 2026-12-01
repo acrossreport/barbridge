@@ -5,6 +5,13 @@ English | [日本語](README.ja.md)
 **A language-independent core for GS1 Sunrise 2027 1D/2D barcode generation,
 written in Rust, usable from any language across a C ABI boundary.**
 
+The barcode, born 50 years ago, served as infrastructure for identifying
+products, and in doing so helped grow not just retail but a whole range of
+industries, logistics included. Over the next 50 years, we add product
+information on top of that, building a new infrastructure shared over the
+internet to improve how business is run. In the end, that leads to one
+thing: food safety.
+
 ## News
 
 - **v0.1.0 released.** The core now generates 1D/2D barcode pairs sized
